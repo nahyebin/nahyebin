@@ -1,3 +1,4 @@
+<!--
 # 👋 Hi, I'm Hyebin
 
 React Native와 React를 활용한 모바일·웹 개발 경험이 있으며,  
@@ -49,3 +50,4 @@ Spring Boot 기반 인증 서비스 개발을 경험하며 풀스택 개발 역�
 - MSA Architecture
 - Kafka
 - Full-Stack Development
+ -->
